@@ -12,7 +12,7 @@ on:
 jobs:
   docs-checks:
     runs-on: ubuntu-latest
-    container: fedora:44  # CURRENT DEVELOPMENT ENVIRONMENT
+    container: fedora:45  # CURRENT DEVELOPMENT ENVIRONMENT
     steps:
       - uses: actions/checkout@v6
         with:
@@ -28,7 +28,7 @@ jobs:
 
   spelling-and-formatting-checks:
     runs-on: ubuntu-latest
-    container: fedora:44  # CURRENT DEVELOPMENT ENVIRONMENT
+    container: fedora:45  # CURRENT DEVELOPMENT ENVIRONMENT
     steps:
       - name: Install dependencies for Fedora
         run: >
@@ -50,9 +50,9 @@ jobs:
   general_checks:
     uses: stratis-storage/github-actions/.github/workflows/reusable_general.yml@master
     with:
-      fedora-container-image-number: 44  # CURRENT DEVELOPMENT ENVIRONMENT
+      fedora-container-image-number: 45  # CURRENT DEVELOPMENT ENVIRONMENT
 
   commit-checks:
     uses: stratis-storage/github-actions/.github/workflows/commits.yml@master
     with:
-      fedora-container-image-number: 44  # CURRENT DEVELOPMENT ENVIRONMENT
+      fedora-container-image-number: 45  # CURRENT DEVELOPMENT ENVIRONMENT
